@@ -1,0 +1,81 @@
+body {
+    background: #f4f6f8;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .container {
+    max-width: 750px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 40px;
+  }
+  
+  /* Encabezado */
+  h1 {
+    font-weight: 600;
+    color: #0d6efd;
+  }
+  
+  /* Formulario */
+  form {
+    background: #f9fafc;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e3e6eb;
+  }
+  
+  /* Campos del formulario */
+  input.form-control {
+    border-radius: 8px;
+    border: 1px solid #d0d4da;
+    transition: all 0.2s;
+  }
+  
+  input.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.3);
+  }
+  
+  /* Botón principal */
+  .btn-primary {
+    background: #0d6efd;
+    border: none;
+    transition: 0.2s;
+    font-weight: 500;
+  }
+  
+  .btn-primary:hover {
+    background: #0b5ed7;
+    transform: translateY(-1px);
+  }
+  
+  /* Tabla */
+  table {
+    margin-top: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  thead {
+    background: #0d6efd;
+    color: white;
+  }
+  
+  tbody tr:hover {
+    background: #f1f3f7;
+  }
+  
+  /* Total del mes */
+  #totalMes {
+    font-size: 1.4rem;
+    font-weight: 600;
+  }
+  
+  /* Mensajes de error */
+  small.text-danger {
+    font-size: 0.85rem;
+    margin-top: 4px;
+    display: block;
+  }
+  
